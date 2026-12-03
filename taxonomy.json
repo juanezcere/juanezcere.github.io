@@ -1,0 +1,744 @@
+{
+  "categories": [
+    {
+      "id": "hardware",
+      "icon": "Cpu",
+      "color": "#34d399",
+      "translations": {
+        "es": "Hardware",
+        "en": "Hardware",
+        "pt": "Hardware",
+        "fr": "Matériel",
+        "de": "Hardware"
+      }
+    },
+    {
+      "id": "medical",
+      "icon": "ShieldCheck",
+      "color": "#f43f5e",
+      "translations": {
+        "es": "Medicina",
+        "en": "Medical",
+        "pt": "Medicina",
+        "fr": "Médical",
+        "de": "Medizin"
+      }
+    },
+    {
+      "id": "telecomunications",
+      "icon": "Radio",
+      "color": "#38bdf8",
+      "translations": {
+        "es": "Telecomunicaciones",
+        "en": "Telecommunications",
+        "pt": "Telecomunicações",
+        "fr": "Télécommunications",
+        "de": "Telekommunikation"
+      }
+    },
+    {
+      "id": "software",
+      "icon": "Code2",
+      "color": "#60a5fa",
+      "translations": {
+        "es": "Software",
+        "en": "Software",
+        "pt": "Software",
+        "fr": "Logiciel",
+        "de": "Software"
+      }
+    },
+    {
+      "id": "iot",
+      "icon": "Wifi",
+      "color": "#0ea5e9",
+      "translations": {
+        "es": "Internet de las cosas",
+        "en": "Internet of things",
+        "pt": "Internet das coisas",
+        "fr": "Internet des objets",
+        "de": "Internet der Dinge"
+      }
+    },
+    {
+      "id": "ivr",
+      "icon": "AudioLines",
+      "color": "#f59e0b",
+      "translations": {
+        "es": "IVR",
+        "en": "IVR",
+        "pt": "IVR",
+        "fr": "IVR",
+        "de": "IVR"
+      }
+    },
+    {
+      "id": "cloud",
+      "icon": "Cloud",
+      "color": "#0ea5e9",
+      "translations": {
+        "es": "Cloud",
+        "en": "Cloud",
+        "pt": "Cloud",
+        "fr": "Cloud",
+        "de": "Cloud"
+      }
+    },
+    {
+      "id": "automation",
+      "icon": "Bot",
+      "color": "#10b981",
+      "translations": {
+        "es": "Automatización",
+        "en": "Automation",
+        "pt": "Automação",
+        "fr": "Automatisation",
+        "de": "Automatisierung"
+      }
+    },
+    {
+      "id": "rest-api",
+      "icon": "Server",
+      "color": "#22c55e",
+      "translations": {
+        "es": "API REST",
+        "en": "REST API",
+        "pt": "API REST",
+        "fr": "API REST",
+        "de": "REST-API"
+      }
+    },
+    {
+      "id": "soap",
+      "icon": "Server",
+      "color": "#0ea5e9",
+      "translations": {
+        "es": "SOAP",
+        "en": "SOAP",
+        "pt": "SOAP",
+        "fr": "SOAP",
+        "de": "SOAP"
+      }
+    },
+    {
+      "id": "embedded-systems",
+      "icon": "Cpu",
+      "color": "#94a3b8",
+      "translations": {
+        "es": "Sistemas embebidos",
+        "en": "Embedded systems",
+        "pt": "Sistemas embarcados",
+        "fr": "Systèmes embarqués",
+        "de": "Eingebettete Systeme"
+      }
+    },
+    {
+      "id": "maps",
+      "icon": "Workflow",
+      "color": "#22c55e",
+      "translations": {
+        "es": "Mapas",
+        "en": "Maps",
+        "pt": "Mapas",
+        "fr": "Cartes",
+        "de": "Karten"
+      }
+    },
+    {
+      "id": "canvas-api",
+      "icon": "Sparkles",
+      "color": "#8b5cf6",
+      "translations": {
+        "es": "Canvas API",
+        "en": "Canvas API",
+        "pt": "Canvas API",
+        "fr": "Canvas API",
+        "de": "Canvas API"
+      }
+    },
+    {
+      "id": "clean-arch",
+      "icon": "Blocks",
+      "color": "#f59e0b",
+      "translations": {
+        "es": "Arquitectura limpia",
+        "en": "Clean architecture",
+        "pt": "Arquitetura limpa",
+        "fr": "Architecture propre",
+        "de": "Saubere Architektur"
+      }
+    },
+    {
+      "id": "css-variables",
+      "icon": "Palette",
+      "color": "#ec4899",
+      "translations": {
+        "es": "Variables CSS",
+        "en": "CSS variables",
+        "pt": "Variáveis CSS",
+        "fr": "Variables CSS",
+        "de": "CSS-Variablen"
+      }
+    },
+    {
+      "id": "storybook",
+      "icon": "BookOpen",
+      "color": "#ff4785",
+      "translations": {
+        "es": "Storybook",
+        "en": "Storybook",
+        "pt": "Storybook",
+        "fr": "Storybook",
+        "de": "Storybook"
+      }
+    },
+    {
+      "id": "web-audio-api",
+      "icon": "AudioLines",
+      "color": "#a78bfa",
+      "translations": {
+        "es": "Web Audio API",
+        "en": "Web Audio API",
+        "pt": "Web Audio API",
+        "fr": "Web Audio API",
+        "de": "Web Audio API"
+      }
+    },
+    {
+      "id": "git-branch",
+      "icon": "GitBranch",
+      "color": "#f06632",
+      "translations": {
+        "es": "Git",
+        "en": "Git",
+        "pt": "Git",
+        "fr": "Git",
+        "de": "Git"
+      }
+    },
+    {
+      "id": "file-code",
+      "icon": "FileCode2",
+      "color": "#64748b",
+      "translations": {
+        "es": "Código",
+        "en": "Code",
+        "pt": "Código",
+        "fr": "Code",
+        "de": "Code"
+      }
+    },
+    {
+      "id": "web-os",
+      "icon": "Monitor",
+      "color": "#78ff9d",
+      "translations": {
+        "es": "Sistema operativo web",
+        "en": "Web operating system",
+        "pt": "Sistema operacional web",
+        "fr": "Système d'exploitation web",
+        "de": "Web-Betriebssystem"
+      }
+    },
+    {
+      "id": "analytics",
+      "icon": "BarChart3",
+      "color": "#4ea8ff",
+      "translations": {
+        "es": "Analítica financiera",
+        "en": "Fintech analytics",
+        "pt": "Análise financeira",
+        "fr": "Analyse financière",
+        "de": "Finanzanalyse"
+      }
+    },
+    {
+      "id": "audio",
+      "icon": "AudioLines",
+      "color": "#c084fc",
+      "translations": {
+        "es": "Audio y DSP",
+        "en": "Audio and DSP",
+        "pt": "Áudio e DSP",
+        "fr": "Audio et DSP",
+        "de": "Audio und DSP"
+      }
+    },
+    {
+      "id": "productivity",
+      "icon": "Workflow",
+      "color": "#fbbf24",
+      "translations": {
+        "es": "Productividad",
+        "en": "Productivity",
+        "pt": "Produtividade",
+        "fr": "Productivité",
+        "de": "Produktivität"
+      }
+    },
+    {
+      "id": "ui-library",
+      "icon": "Palette",
+      "color": "#f472b6",
+      "translations": {
+        "es": "Biblioteca UI",
+        "en": "UI library",
+        "pt": "Biblioteca UI",
+        "fr": "Bibliothèque UI",
+        "de": "UI-Bibliothek"
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "id": "git",
+      "icon": "GitBranch",
+      "color": "#f06632",
+      "translations": {
+        "es": "GIT",
+        "en": "GIT",
+        "pt": "GIT",
+        "fr": "GIT",
+        "de": "GIT"
+      }
+    },
+    {
+      "id": "python",
+      "icon": "FileCode2",
+      "color": "#3776ab",
+      "translations": {
+        "es": "Python",
+        "en": "Python",
+        "pt": "Python",
+        "fr": "Python",
+        "de": "Python"
+      }
+    },
+    {
+      "id": "aws",
+      "icon": "Cloud",
+      "color": "#ff9900",
+      "translations": {
+        "es": "AWS",
+        "en": "AWS",
+        "pt": "AWS",
+        "fr": "AWS",
+        "de": "AWS"
+      }
+    },
+    {
+      "id": "c",
+      "icon": "Cpu",
+      "color": "#a8b9cc",
+      "translations": { "es": "C", "en": "C", "pt": "C", "fr": "C", "de": "C" }
+    },
+    {
+      "id": "cpp",
+      "icon": "Cpu",
+      "color": "#00599c",
+      "translations": {
+        "es": "C++",
+        "en": "C++",
+        "pt": "C++",
+        "fr": "C++",
+        "de": "C++"
+      }
+    },
+    {
+      "id": "react",
+      "icon": "Atom",
+      "color": "#61dafb",
+      "translations": {
+        "es": "React",
+        "en": "React",
+        "pt": "React",
+        "fr": "React",
+        "de": "React"
+      }
+    },
+    {
+      "id": "javascript",
+      "icon": "Braces",
+      "color": "#f7df1e",
+      "translations": {
+        "es": "JavaScript",
+        "en": "JavaScript",
+        "pt": "JavaScript",
+        "fr": "JavaScript",
+        "de": "JavaScript"
+      }
+    },
+    {
+      "id": "typescript",
+      "icon": "Code2",
+      "color": "#3178c6",
+      "translations": {
+        "es": "TypeScript",
+        "en": "TypeScript",
+        "pt": "TypeScript",
+        "fr": "TypeScript",
+        "de": "TypeScript"
+      }
+    },
+    {
+      "id": "java",
+      "icon": "Coffee",
+      "color": "#f89820",
+      "translations": {
+        "es": "Java",
+        "en": "Java",
+        "pt": "Java",
+        "fr": "Java",
+        "de": "Java"
+      }
+    },
+    {
+      "id": "ai",
+      "icon": "Brain",
+      "color": "#a855f7",
+      "translations": {
+        "es": "IA",
+        "en": "AI",
+        "pt": "IA",
+        "fr": "IA",
+        "de": "KI"
+      }
+    },
+    {
+      "id": "csharp",
+      "icon": "Hash",
+      "color": "#9b51e0",
+      "translations": {
+        "es": "C#",
+        "en": "C#",
+        "pt": "C#",
+        "fr": "C#",
+        "de": "C#"
+      }
+    },
+    {
+      "id": "sql",
+      "icon": "Database",
+      "color": "#e38c00",
+      "translations": {
+        "es": "SQL",
+        "en": "SQL",
+        "pt": "SQL",
+        "fr": "SQL",
+        "de": "SQL"
+      }
+    },
+    {
+      "id": "nosql",
+      "icon": "Database",
+      "color": "#4db33d",
+      "translations": {
+        "es": "NoSQL",
+        "en": "NoSQL",
+        "pt": "NoSQL",
+        "fr": "NoSQL",
+        "de": "NoSQL"
+      }
+    },
+    {
+      "id": "vite",
+      "icon": "Zap",
+      "color": "#646cff",
+      "translations": {
+        "es": "Vite",
+        "en": "Vite",
+        "pt": "Vite",
+        "fr": "Vite",
+        "de": "Vite"
+      }
+    },
+    {
+      "id": "vue",
+      "icon": "Layers3",
+      "color": "#42b883",
+      "translations": {
+        "es": "Vue.js",
+        "en": "Vue.js",
+        "pt": "Vue.js",
+        "fr": "Vue.js",
+        "de": "Vue.js"
+      }
+    },
+    {
+      "id": "docker",
+      "icon": "Box",
+      "color": "#2496ed",
+      "translations": {
+        "es": "Docker",
+        "en": "Docker",
+        "pt": "Docker",
+        "fr": "Docker",
+        "de": "Docker"
+      }
+    },
+    {
+      "id": "kubernetes",
+      "icon": "Box",
+      "color": "#326ce5",
+      "translations": {
+        "es": "Kubernetes",
+        "en": "Kubernetes",
+        "pt": "Kubernetes",
+        "fr": "Kubernetes",
+        "de": "Kubernetes"
+      }
+    },
+    {
+      "id": "terraform",
+      "icon": "Box",
+      "color": "#844fba",
+      "translations": {
+        "es": "Terraform",
+        "en": "Terraform",
+        "pt": "Terraform",
+        "fr": "Terraform",
+        "de": "Terraform"
+      }
+    },
+    {
+      "id": "kafka",
+      "icon": "Workflow",
+      "color": "#ffd166",
+      "translations": {
+        "es": "Kafka",
+        "en": "Kafka",
+        "pt": "Kafka",
+        "fr": "Kafka",
+        "de": "Kafka"
+      }
+    },
+    {
+      "id": "sonarqube",
+      "icon": "ShieldCheck",
+      "color": "#4e9bcd",
+      "translations": {
+        "es": "SonarQube",
+        "en": "SonarQube",
+        "pt": "SonarQube",
+        "fr": "SonarQube",
+        "de": "SonarQube"
+      }
+    },
+    {
+      "id": "platformio",
+      "icon": "Cpu",
+      "color": "#f6a623",
+      "translations": {
+        "es": "PlatformIO",
+        "en": "PlatformIO",
+        "pt": "PlatformIO",
+        "fr": "PlatformIO",
+        "de": "PlatformIO"
+      }
+    },
+    {
+      "id": "kicad",
+      "icon": "CircuitBoard",
+      "color": "#314cb6",
+      "translations": {
+        "es": "KiCAD",
+        "en": "KiCAD",
+        "pt": "KiCAD",
+        "fr": "KiCAD",
+        "de": "KiCAD"
+      }
+    },
+    {
+      "id": "tailwind",
+      "icon": "Palette",
+      "color": "#38bdf8",
+      "translations": {
+        "es": "Tailwind",
+        "en": "Tailwind",
+        "pt": "Tailwind",
+        "fr": "Tailwind",
+        "de": "Tailwind"
+      }
+    },
+    {
+      "id": "websockets",
+      "icon": "Server",
+      "color": "#10b981",
+      "translations": {
+        "es": "WebSockets",
+        "en": "WebSockets",
+        "pt": "WebSockets",
+        "fr": "WebSockets",
+        "de": "WebSockets"
+      }
+    },
+    {
+      "id": "raspberry-pi",
+      "icon": "CircuitBoard",
+      "color": "#c0514a",
+      "translations": {
+        "es": "Raspberry Pi",
+        "en": "Raspberry Pi",
+        "pt": "Raspberry Pi",
+        "fr": "Raspberry Pi",
+        "de": "Raspberry Pi"
+      }
+    },
+    {
+      "id": "s3",
+      "icon": "Cloud",
+      "color": "#569a31",
+      "translations": {
+        "es": "Amazon S3",
+        "en": "Amazon S3",
+        "pt": "Amazon S3",
+        "fr": "Amazon S3",
+        "de": "Amazon S3"
+      }
+    },
+    {
+      "id": "ec2",
+      "icon": "Server",
+      "color": "#f59e0b",
+      "translations": {
+        "es": "Amazon EC2",
+        "en": "Amazon EC2",
+        "pt": "Amazon EC2",
+        "fr": "Amazon EC2",
+        "de": "Amazon EC2"
+      }
+    },
+    {
+      "id": "email",
+      "icon": "Mail",
+      "color": "#0ea5e9",
+      "translations": {
+        "es": "Correo electrónico",
+        "en": "Email",
+        "pt": "E-mail",
+        "fr": "E-mail",
+        "de": "E-Mail"
+      }
+    },
+    {
+      "id": "arduino",
+      "icon": "Cpu",
+      "color": "#00979d",
+      "translations": {
+        "es": "Arduino",
+        "en": "Arduino",
+        "pt": "Arduino",
+        "fr": "Arduino",
+        "de": "Arduino"
+      }
+    },
+    {
+      "id": "esp32",
+      "icon": "Cpu",
+      "color": "#e8354a",
+      "translations": {
+        "es": "ESP32",
+        "en": "ESP32",
+        "pt": "ESP32",
+        "fr": "ESP32",
+        "de": "ESP32"
+      }
+    },
+    {
+      "id": "lora",
+      "icon": "Radio",
+      "color": "#7c3aed",
+      "translations": {
+        "es": "LoRa",
+        "en": "LoRa",
+        "pt": "LoRa",
+        "fr": "LoRa",
+        "de": "LoRa"
+      }
+    },
+    {
+      "id": "wifi",
+      "icon": "Wifi",
+      "color": "#2563eb",
+      "translations": {
+        "es": "Wi-Fi",
+        "en": "Wi-Fi",
+        "pt": "Wi-Fi",
+        "fr": "Wi-Fi",
+        "de": "Wi-Fi"
+      }
+    },
+    {
+      "id": "bluetooth",
+      "icon": "Radio",
+      "color": "#3b82f6",
+      "translations": {
+        "es": "Bluetooth",
+        "en": "Bluetooth",
+        "pt": "Bluetooth",
+        "fr": "Bluetooth",
+        "de": "Bluetooth"
+      }
+    },
+    {
+      "id": "mariadb",
+      "icon": "Database",
+      "color": "#14b8a6",
+      "translations": {
+        "es": "MariaDB",
+        "en": "MariaDB",
+        "pt": "MariaDB",
+        "fr": "MariaDB",
+        "de": "MariaDB"
+      }
+    },
+    {
+      "id": "mysql",
+      "icon": "Database",
+      "color": "#4479a1",
+      "translations": {
+        "es": "MySQL",
+        "en": "MySQL",
+        "pt": "MySQL",
+        "fr": "MySQL",
+        "de": "MySQL"
+      }
+    },
+    {
+      "id": "mongodb",
+      "icon": "Database",
+      "color": "#47a248",
+      "translations": {
+        "es": "MongoDB",
+        "en": "MongoDB",
+        "pt": "MongoDB",
+        "fr": "MongoDB",
+        "de": "MongoDB"
+      }
+    },
+    {
+      "id": "fastapi",
+      "icon": "Zap",
+      "color": "#009688",
+      "translations": {
+        "es": "FastAPI",
+        "en": "FastAPI",
+        "pt": "FastAPI",
+        "fr": "FastAPI",
+        "de": "FastAPI"
+      }
+    },
+    {
+      "id": "asterisk",
+      "icon": "Radio",
+      "color": "#f97316",
+      "translations": {
+        "es": "Asterisk",
+        "en": "Asterisk",
+        "pt": "Asterisk",
+        "fr": "Asterisk",
+        "de": "Asterisk"
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Juan Esteban García Cardona",
+  "badge": "DEV",
+  "avatarUrls": {
+    "light": "/images/profile/light.jpg",
+    "dark": "/images/profile/dark.jpg"
+  },
+  "technologyIds": [
+    "git",
+    "python",
+    "aws",
+    "c",
+    "cpp",
+    "react",
+    "javascript",
+    "typescript",
+    "java",
+    "ai",
+    "csharp",
+    "sql",
+    "nosql",
+    "vite",
+    "vue",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "kafka",
+    "sonarqube",
+    "platformio",
+    "kicad",
+    "tailwind",
+    "websockets",
+    "raspberry-pi",
+    "s3",
+    "ec2",
+    "email",
+    "esp32",
+    "lora",
+    "wifi",
+    "mariadb",
+    "arduino",
+    "mysql",
+    "mongodb",
+    "fastapi",
+    "asterisk"
+  ],
+  "email": "juanezcere@gmail.com",
+  "socialLinks": [
+    { "id": "page", "label": "Page", "url": "https://juanezcere.github.io/" },
+    { "id": "github", "label": "GitHub", "url": "https://github.com/juanezcere" },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/juan-esteban-garcia-cardona-221222238/"
+    },
+    { "id": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@MrJuanezzz" }
+  ],
+  "translations": {
+    "es": {
+      "title": "Especialista en Ingeniería de Software & Ingeniero Electrónico",
+      "bio": "Moverme entre la electrónica y el desarrollo de software me permite resolver problemas completos, sin fronteras entre el dispositivo físico y la plataforma digital. Ya sea programando microcontroladores en tiempo real o diseñando microservicios y flujos automatizados, me motiva crear soluciones limpias, confiables y pensadas para durar.",
+      "description": "En el día a día disfruto trabajando con Python para automatización, servicios y procesamiento de datos, orquestando cargas en Kubernetes y construyendo arquitecturas distribuidas que escalan con facilidad. Un gran ejemplo de ello es QA Studio, una plataforma distribuida de pruebas automatizadas para sistemas IVR donde se unen telefonía VoIP, flujos asíncronos, contenedores y validación end-to-end para garantizar que cada interacción de voz responda como debe. Ya sea programando microcontroladores en tiempo real o diseñando sistemas en la nube, me motiva crear soluciones limpias, confiables y pensadas para durar."
+    },
+    "en": {
+      "title": "Software Engineering Specialist & Electronic Engineer",
+      "bio": "Moving between electronics and software development allows me to solve complete problems, with no boundaries between the physical device and the digital platform. Whether programming microcontrollers in real time or designing microservices and automated workflows, I am driven to create clean, reliable solutions built to last.",
+      "description": "Day to day, I enjoy working with Python for automation, services, and data processing, orchestrating workloads on Kubernetes, and building distributed architectures that scale with ease. A great example is QA Studio, a distributed test automation platform for IVR systems that brings together VoIP telephony, asynchronous workflows, containers, and end-to-end validation to ensure every voice interaction responds as expected. Whether programming microcontrollers in real time or designing cloud systems, I am driven to create clean, reliable solutions built to last."
+    },
+    "pt": {
+      "title": "Especialista em Engenharia de Software & Engenheiro Eletrônico",
+      "bio": "Transitar entre a eletrônica e o desenvolvimento de software me permite resolver problemas completos, sem fronteiras entre o dispositivo físico e a plataforma digital. Seja programando microcontroladores em tempo real ou projetando microsserviços e fluxos automatizados, motiva-me criar soluções limpas, confiáveis e feitas para durar.",
+      "description": "No dia a dia, gosto de trabalhar com Python para automação, serviços e processamento de dados, orquestrando cargas no Kubernetes e construindo arquiteturas distribuídas que escalam com facilidade. Um ótimo exemplo disso é o QA Studio, uma plataforma distribuída de automação de testes para sistemas IVR que reúne telefonia VoIP, fluxos assíncronos, contêineres e validação end-to-end para garantir que cada interação de voz responda como deve. Seja programando microcontroladores em tempo real ou projetando sistemas na nuvem, motiva-me criar soluções limpas, confiáveis e feitas para durar."
+    },
+    "fr": {
+      "title": "Spécialiste en Génie Logiciel & Ingénieur Électronicien",
+      "bio": "Naviguer entre l'électronique et le développement logiciel me permet de résoudre des problèmes complets, sans frontières entre l'appareil physique et la plateforme numérique. Qu'il s'agisse de programmer des microcontrôleurs en temps réel ou de concevoir des microservices et des workflows automatisés, j'ai à cœur de créer des solutions propres, fiables et durables.",
+      "description": "Au quotidien, j'apprécie de travailler avec Python pour l'automatisation, les services et le traitement de données, d'orchestrer des charges sur Kubernetes et de bâtir des architectures distribuées qui montent en charge facilement. QA Studio en est un excellent exemple : une plateforme distribuée d'automatisation de tests pour systèmes SVI/IVR qui réunit téléphonie VoIP, flux asynchrones, conteneurs et validation de bout en bout afin de garantir que chaque interaction vocale réagisse comme prévu. Qu'il s'agisse de programmer des microcontrôleurs en temps réel ou de concevoir des systèmes cloud, j'ai à cœur de créer des solutions propres, fiables et durables."
+    },
+    "de": {
+      "title": "Spezialist für Software Engineering & Elektronikingenieur",
+      "bio": "Der Wechsel zwischen Elektronik und Softwareentwicklung ermöglicht es mir, ganzheitliche Probleme zu lösen – ohne Grenzen zwischen physischem Gerät und digitaler Plattform. Ob ich Mikrocontroller in Echtzeit programmiere oder Microservices sowie automatisierte Workflows entwerfe: Mich motiviert es, saubere, zuverlässige und langlebige Lösungen zu schaffen.",
+      "description": "Im Alltag arbeite ich gerne mit Python für Automatisierung, Services und Datenverarbeitung, orchestriere Workloads in Kubernetes und baue verteilte Architekturen, die mühelos skalieren. Ein gutes Beispiel dafür ist QA Studio, eine verteilte Testautomatisierungsplattform für IVR-Systeme, die VoIP-Telefonie, asynchrone Abläufe, Container und End-to-End-Validierung vereint, damit jede Sprachinteraktion wie erwartet reagiert. Ob ich Mikrocontroller in Echtzeit programmiere oder Cloud-Systeme entwerfe: Mich motiviert es, saubere, zuverlässige und langlebige Lösungen zu schaffen."
+    }
+  }
+}

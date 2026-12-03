@@ -1,0 +1,335 @@
+[
+  {
+    "id": "npwt",
+    "featured": true,
+    "private": true,
+    "year": 2025,
+    "categoryIds": ["software", "hardware", "medical", "embedded-systems"],
+    "technologyIds": ["cpp", "platformio", "kicad", "esp32"],
+    "imageUrl": "/images/projects/vortex-audio-engine.jpg",
+    "repositoryUrl": "https://github.com/Pimedica-S-A/NPWT",
+    "translations": {
+      "es": {
+        "title": "NPWT",
+        "shortDescription": "Sistema Embebido para Terapia de Presión Negativa para Heridas (NPWT)",
+        "longDescription": "Desarrollo integral de hardware a medida y firmware en C++ para un dispositivo médico de tratamiento avanzado de heridas. Basado en la arquitectura ESP32 / ESP32-S3, el sistema implementa control de lazo cerrado para terapias continuas, intermitentes y sinusoidales, garantizando precisión clínica mediante filtrado digital de señales y una interfaz táctil capacitiva de alta respuesta."
+      },
+      "en": {
+        "title": "NPWT",
+        "shortDescription": "Embedded System for Negative Pressure Wound Therapy (NPWT)",
+        "longDescription": "End-to-end custom hardware and C++ firmware development for an advanced wound care medical device. Built on the ESP32 / ESP32-S3 architecture, the system implements closed-loop control for continuous, intermittent, and sinusoidal therapies, ensuring clinical precision through digital signal filtering and a highly responsive capacitive touch interface."
+      },
+      "pt": {
+        "title": "NPWT",
+        "shortDescription": "Sistema Embarcado para Terapia por Pressão Negativa para Feridas (NPWT)",
+        "longDescription": "Desenvolvimento integral de hardware sob medida e firmware em C++ para um dispositivo médico de tratamento avançado de feridas. Baseado na arquitetura ESP32 / ESP32-S3, o sistema implementa controle em malha fechada para terapias contínuas, intermitentes e senoidais, garantindo precisão clínica por meio de filtragem digital de sinais e uma interface tátil capacitiva de alta resposta."
+      },
+      "fr": {
+        "title": "NPWT",
+        "shortDescription": "Système Embarqué pour la Thérapie par Pression Négative des Plaies (NPWT)",
+        "longDescription": "Développement complet de matériel sur mesure et de micrologiciel en C++ pour un dispositif médical de traitement avancé des plaies. Basé sur l'architecture ESP32 / ESP32-S3, le système met en œuvre un contrôle en boucle fermée pour les thérapies continues, intermittentes et sinusoïdales, garantissant une précision clinique grâce au filtrage numérique des signaux et à une interface tactile capacitive très réactive."
+      },
+      "de": {
+        "title": "NPWT",
+        "shortDescription": "Eingebettetes System für die Unterdruck-Wundtherapie (NPWT)",
+        "longDescription": "Ganzheitliche Entwicklung von maßgeschneiderter Hardware und C++-Firmware für ein medizinisches Gerät zur fortschrittlichen Wundbehandlung. Basierend auf der ESP32 / ESP32-S3-Architektur implementiert das System eine geschlossene Regelkreissteuerung für kontinuierliche, intermittierende und sinusförmige Therapien und gewährleistet klinische Präzision durch digitale Signalfilterung sowie eine reaktionsschnelle kapazitive Touch-Oberfläche."
+      }
+    }
+  },
+  {
+    "id": "ekg",
+    "featured": false,
+    "private": true,
+    "year": 2020,
+    "categoryIds": ["software", "hardware", "medical"],
+    "technologyIds": ["python", "raspberry-pi", "s3", "email"],
+    "imageUrl": "/images/projects/solstice-design-system.jpg",
+    "repositoryUrl": "https://github.com/Pimedica-S-A/EKG",
+    "translations": {
+      "es": {
+        "title": "Tele-EKG",
+        "shortDescription": "Adquisición, Reconstrucción y Telemetría de Señal EKG con Raspberry Pi",
+        "longDescription": "Sistema de adquisición y procesamiento de estudios electrocardiográficos (EKG) en Raspberry Pi que reconstruye la señal a partir de datos muestreados, publica los resultados y trazas procesadas mediante una API y los envía por correo electrónico."
+      },
+      "en": {
+        "title": "Tele-EKG",
+        "shortDescription": "ECG Signal Acquisition, Reconstruction, and Telemetry with Raspberry Pi",
+        "longDescription": "Raspberry Pi-based system for acquiring electrocardiographic (ECG) studies, reconstructing the signal from sampled data, publishing results and processed traces via an API and S3 storage, and sending reports via email."
+      },
+      "pt": {
+        "title": "Tele-EKG",
+        "shortDescription": "Aquisição, Reconstrução e Telemetria de Sinal EKG com Raspberry Pi",
+        "longDescription": "Sistema baseado em Raspberry Pi para aquisição e processamento de estudos eletrocardiográficos (EKG), reconstruindo o sinal a partir de dados amostrados, publicando resultados e traços processados via API e armazenamento S3 e enviando relatórios por e-mail."
+      },
+      "fr": {
+        "title": "Tele-EKG",
+        "shortDescription": "Acquisition, Reconstruction et Télémétrie du Signal EKG avec Raspberry Pi",
+        "longDescription": "Système basé sur Raspberry Pi pour l'acquisition et le traitement d'études électrocardiographiques (EKG), la reconstruction du signal à partir de données échantillonnées, la publication des résultats et tracés traités via une API et le stockage S3, ainsi que l'envoi par e-mail."
+      },
+      "de": {
+        "title": "Tele-EKG",
+        "shortDescription": "EKG-Signalerfassung, Rekonstruktion und Telemetrie mit Raspberry Pi",
+        "longDescription": "Raspberry-Pi-basiertes System zur Erfassung und Verarbeitung elektrokardiografischer (EKG) Studien, Rekonstruktion des Signals aus Abtastdaten, Veröffentlichung von Ergebnissen und verarbeiteten Verläufen über eine API sowie S3-Speicher und Versand per E-Mail."
+      }
+    }
+  },
+  {
+    "id": "node",
+    "featured": false,
+    "private": true,
+    "year": 2018,
+    "categoryIds": [
+      "software",
+      "hardware",
+      "medical",
+      "iot",
+      "embedded-systems"
+    ],
+    "technologyIds": ["cpp", "esp32", "lora", "kicad"],
+    "imageUrl": "/images/projects/solstice-design-system.jpg",
+    "repositoryUrl": "https://github.com/Pimedica-S-A/Nodes",
+    "translations": {
+      "es": {
+        "title": "Nodos de telemetría",
+        "shortDescription": "Sistema distribuido de adquisición multisensor y transmisión inalámbrica de telemetría",
+        "longDescription": "Diseño e implementación de nodos embebidos de bajo consumo para la captura, filtrado y transmisión confiable de datos de sensores a través de redes inalámbricas, integrando protocolos de comunicación resilientes para monitoreo remoto en tiempo real. El sistema garantiza la integridad y trazabilidad de los datos mediante protocolos de enrutamiento tolerantes a fallos y sincronización hacia plataformas de monitoreo en la nube."
+      },
+      "en": {
+        "title": "Telemetry Nodes",
+        "shortDescription": "Distributed multi-sensor acquisition and wireless telemetry transmission system",
+        "longDescription": "Design and implementation of low-power embedded nodes for capturing, filtering, and reliably transmitting sensor data over wireless networks, integrating resilient communication protocols for real-time remote monitoring. The system ensures data integrity and traceability through fault-tolerant routing protocols and synchronization with cloud monitoring platforms."
+      },
+      "pt": {
+        "title": "Nós de telemetria",
+        "shortDescription": "Sistema distribuído de aquisição multissensor e transmissão sem fio de telemetria",
+        "longDescription": "Projeto e implementação de nós embarcados de baixo consumo para captura, filtragem e transmissão confiável de dados de sensores por meio de redes sem fio, integrando protocolos de comunicação resilientes para monitoramento remoto em tempo real. O sistema garante a integridade e rastreabilidade dos dados por meio de protocolos de roteamento tolerantes a falhas e sincronização com plataformas de monitoramento em nuvem."
+      },
+      "fr": {
+        "title": "Nœuds de télémétrie",
+        "shortDescription": "Système distribué d'acquisition multicapteur et de transmission sans fil de télémétrie",
+        "longDescription": "Conception et mise en œuvre de nœuds embarqués à basse consommation pour la capture, le filtrage et la transmission fiable des données de capteurs via des réseaux sans fil, intégrant des protocoles de communication résilients pour la surveillance à distance en temps réel. Le système garantit l'intégrité et la traçabilité des données grâce à des protocoles de routage tolérants aux pannes et une synchronisation vers des plateformes de surveillance cloud."
+      },
+      "de": {
+        "title": "Telemetrieknoten",
+        "shortDescription": "Verteiltes Multisensor-Erfassungs- und drahtloses Telemetrieübertragungssystem",
+        "longDescription": "Entwurf und Implementierung energieeffizienter eingebetteter Knoten zur Erfassung, Filterung und zuverlässigen Übertragung von Sensordaten über drahtlose Netzwerke unter Integration ausfallsicherer Kommunikationsprotokolle für die Echtzeit-Fernüberwachung. Das System gewährleistet Datenintegrität und Rückverfolgbarkeit durch fehlertolerante Routing-Protokolle und die Synchronisierung mit Cloud-Überwachungsplattformen."
+      }
+    }
+  },
+  {
+    "id": "gateway",
+    "featured": false,
+    "private": true,
+    "year": 2018,
+    "categoryIds": ["software", "hardware", "medical", "iot"],
+    "technologyIds": ["python", "raspberry-pi", "lora", "kicad"],
+    "imageUrl": "/images/projects/solstice-design-system.jpg",
+    "repositoryUrl": "https://github.com/Pimedica-S-A/Gateway",
+    "translations": {
+      "es": {
+        "title": "Gateway de telemetría",
+        "shortDescription": "Pasarela IoT para recepción de redes inalámbricas LoRa, procesamiento en el borde y publicación en la nube",
+        "longDescription": "Diseño y desarrollo de una pasarela (gateway) IoT encargada de concentrar, validar y procesar tramas provenientes de redes inalámbricas LoRa, actuando como puente entre los nodos de campo y la infraestructura en la nube. El sistema incorpora almacenamiento en búfer local ante pérdidas de conectividad, normalización de tramas y publicación segura en plataformas IoT mediante protocolos estándar de mensajería."
+      },
+      "en": {
+        "title": "Telemetry Gateway",
+        "shortDescription": "IoT gateway for LoRa wireless network reception, edge processing, and cloud publishing",
+        "longDescription": "Design and development of an IoT gateway responsible for concentrating, validating, and processing frames from LoRa wireless networks, acting as a bridge between field nodes and cloud infrastructure. The system incorporates local buffering during connectivity outages, payload normalization, and secure publishing to IoT platforms via standard messaging protocols."
+      },
+      "pt": {
+        "title": "Gateway de telemetria",
+        "shortDescription": "Gateway IoT para recepção de redes sem fio LoRa, processamento na borda e publicação na nuvem",
+        "longDescription": "Projeto e desenvolvimento de um gateway IoT responsável por concentrar, validar e processar quadros provenientes de redes sem fio LoRa, atuando como ponte entre os nós de campo e a infraestrutura em nuvem. O sistema incorpora armazenamento em buffer local durante quedas de conectividade, normalização de pacotes e publicação segura em plataformas IoT por meio de protocolos padrão de mensagens."
+      },
+      "fr": {
+        "title": "Passerelle de télémétrie",
+        "shortDescription": "Passerelle IoT pour la réception de réseaux sans fil LoRa, le traitement en périphérie et la publication cloud",
+        "longDescription": "Conception et développement d'une passerelle IoT chargée de concentrer, valider et traiter les trames issues de réseaux sans fil LoRa, servant de pont entre les nœuds de terrain et l'infrastructure cloud. Le système intègre une mise en mémoire tampon locale en cas de perte de connectivité, la normalisation des trames et la publication sécurisée vers des plateformes IoT via des protocoles de messagerie standard."
+      },
+      "de": {
+        "title": "Telemetrie-Gateway",
+        "shortDescription": "IoT-Gateway für den Empfang drahtloser LoRa-Netzwerke, Edge-Verarbeitung und Cloud-Veröffentlichung",
+        "longDescription": "Entwurf und Entwicklung eines IoT-Gateways zur Bündelung, Validierung und Verarbeitung von Datenpaketen aus drahtlosen LoRa-Netzwerken als Brücke zwischen Feldknoten und Cloud-Infrastruktur. Das System umfasst lokale Pufferung bei Verbindungsausfällen, Nutzlast-Normalisierung sowie eine sichere Veröffentlichung auf IoT-Plattformen über Standard-Messaging-Protokolle."
+      }
+    }
+  },
+  {
+    "id": "edoctor",
+    "featured": false,
+    "private": true,
+    "year": 2023,
+    "categoryIds": [
+      "software",
+      "hardware",
+      "medical",
+      "iot",
+      "embedded-systems"
+    ],
+    "technologyIds": ["python", "esp32", "wifi", "bluetooth"],
+    "imageUrl": "/images/projects/vortex-audio-engine.jpg",
+    "repositoryUrl": "https://github.com/Pimedica-S-A/eDoctor",
+    "translations": {
+      "es": {
+        "title": "eDoctor",
+        "shortDescription": "Dispositivo embebido para monitoreo no invasivo de variables fisiológicas mediante acelerometría",
+        "longDescription": "Diseño y desarrollo de un dispositivo biomédico portátil orientado a la captura y análisis no invasivo de variables fisiológicas y biomecánicas a partir de sensores inerciales (acelerometría de alta sensibilidad). El sistema integra etapas de acondicionamiento, filtrado digital de señales y extracción de parámetros biométricos en tiempo real para el seguimiento continuo de actividad y signos vitales."
+      },
+      "en": {
+        "title": "eDoctor",
+        "shortDescription": "Embedded device for non-invasive monitoring of physiological variables via accelerometry",
+        "longDescription": "Design and development of a portable biomedical device aimed at the non-invasive capture and analysis of physiological and biomechanical variables using high-sensitivity inertial sensors (accelerometry). The system integrates signal conditioning, digital filtering, and real-time biometric parameter extraction for continuous activity and vital signs monitoring."
+      },
+      "pt": {
+        "title": "eDoctor",
+        "shortDescription": "Dispositivo embarcado para monitoramento não invasivo de variáveis fisiológicas por acelerometria",
+        "longDescription": "Projeto e desenvolvimento de um dispositivo biomédico portátil voltado à captura e análise não invasiva de variáveis fisiológicas e biomecânicas a partir de sensores inerciais (acelerometria de alta sensibilidade). O sistema integra etapas de condicionamento, filtragem digital de sinais e extração de parâmetros biométricos em tempo real para o acompanhamento contínuo de atividade e sinais vitais."
+      },
+      "fr": {
+        "title": "eDoctor",
+        "shortDescription": "Dispositif embarqué pour la surveillance non invasive de variables physiologiques par accélérométrie",
+        "longDescription": "Conception et développement d'un dispositif biomédical portable dédié à la capture et à l'analyse non invasive de variables physiologiques et biomécaniques à l'aide de capteurs inertiels (accélérométrie haute sensibilité). Le système intègre le conditionnement du signal, le filtrage numérique et l'extraction en temps réel de paramètres biométriques pour le suivi continu de l'activité et des signes vitaux."
+      },
+      "de": {
+        "title": "eDoctor",
+        "shortDescription": "Eingebettetes Gerät zur nicht-invasiven Überwachung physiologischer Parameter mittels Beschleunigungssensorik",
+        "longDescription": "Entwurf und Entwicklung eines tragbaren biomedizinischen Geräts zur nicht-invasiven Erfassung und Analyse physiologischer und biomechanischer Parameter mithilfe hochempfindlicher Inertialsensoren (Beschleunigungssensorik). Das System integriert Signalkonditionierung, digitale Filterung und Echtzeit-Extraktion biometrischer Parameter zur kontinuierlichen Überwachung von Aktivität und Vitalzeichen."
+      }
+    }
+  },
+  {
+    "id": "testingivr",
+    "featured": true,
+    "private": false,
+    "year": 2026,
+    "categoryIds": [
+      "software",
+      "telecomunications",
+      "ivr",
+      "cloud",
+      "automation"
+    ],
+    "technologyIds": [
+      "python",
+      "mariadb",
+      "aws",
+      "fastapi",
+      "react",
+      "typescript",
+      "kafka",
+      "asterisk",
+      "docker",
+      "kubernetes",
+      "terraform",
+      "ec2",
+      "s3"
+    ],
+    "imageUrl": "/images/projects/nebula-cloud-os.jpg",
+    "repositoryUrl": "https://github.com/juanezcere/TestingIVR",
+    "translations": {
+      "es": {
+        "title": "QA Studio",
+        "shortDescription": "Plataforma distribuida de automatización de pruebas end-to-end para sistemas IVR y telefonía VoIP",
+        "longDescription": "Arquitectura distribuida orientada a eventos para la ejecución automatizada y validación de flujos de Respuesta de Voz Interactiva (IVR). El sistema orquesta llamadas SIP en tiempo real, simulación de tonos DTMF y síntesis/reconocimiento de voz (TTS/STT), desacoplando la ejecución de pruebas mediante mensajería asíncrona, almacenamiento de evidencias de audio y despliegue en contenedores."
+      },
+      "en": {
+        "title": "QA Studio",
+        "shortDescription": "Distributed end-to-end test automation platform for IVR and VoIP telephony systems",
+        "longDescription": "Event-driven distributed architecture for automated execution and validation of Interactive Voice Response (IVR) flows. The platform orchestrates real-time SIP calls, DTMF tone simulation, and speech synthesis/recognition (TTS/STT), decoupling test execution through asynchronous messaging, audio evidence storage, and containerized deployment."
+      },
+      "pt": {
+        "title": "QA Studio",
+        "shortDescription": "Plataforma distribuída de automação de testes end-to-end para sistemas IVR e telefonia VoIP",
+        "longDescription": "Arquitetura distribuída orientada a eventos para execução automatizada e validação de fluxos de Unidade de Resposta Audível (URA/IVR). O sistema orquestra chamadas SIP em tempo real, simulação de tons DTMF e síntese/reconhecimento de voz (TTS/STT), desacoplando a execução de testes por meio de mensageria assíncrona, armazenamento de evidências de áudio e implantação em contêineres."
+      },
+      "fr": {
+        "title": "QA Studio",
+        "shortDescription": "Plateforme distribuée d'automatisation de tests de bout en bout pour systèmes SVI et téléphonie VoIP",
+        "longDescription": "Architecture distribuée orientée événements pour l'exécution automatisée et la validation de flux de Serveurs Vocaux Interactifs (SVI/IVR). Le système orchestre des appels SIP en temps réel, la simulation de tonalités DTMF et la synthèse/reconnaissance vocale (TTS/STT), découplant l'exécution des tests via une messagerie asynchrone, le stockage des preuves audio et un déploiement conteneurisé."
+      },
+      "de": {
+        "title": "QA Studio",
+        "shortDescription": "Verteilte End-to-End-Testautomatisierungsplattform für IVR- und VoIP-Telefoniesysteme",
+        "longDescription": "Ereignisgesteuerte verteilte Architektur zur automatisierten Ausführung und Validierung von Interactive-Voice-Response-Abläufen (IVR). Das System orchestriert Echtzeit-SIP-Anrufe, DTMF-Tonsimulation sowie Sprachsynthese und -erkennung (TTS/STT) und entkoppelt die Testausführung durch asynchrone Nachrichtenübermittlung, Speicherung von Audio-Nachweisen und containerisierte Bereitstellung."
+      }
+    }
+  },
+  {
+    "id": "maps",
+    "featured": true,
+    "private": true,
+    "year": 2022,
+    "categoryIds": ["maps"],
+    "technologyIds": [
+      "python",
+      "fastapi",
+      "javascript",
+      "vite",
+      "react",
+      "websockets"
+    ],
+    "imageUrl": "/images/projects/chrono-task-ai.jpg",
+    "translations": {
+      "es": {
+        "title": "Maps",
+        "shortDescription": "Sistema operativo web con gestión de ventanas translúcidas, sistema de archivos virtual y sincronización en tiempo real.",
+        "longDescription": "Sistema operativo web con gestión de ventanas translúcidas, sistema de archivos virtual y sincronización en tiempo real."
+      },
+      "en": {
+        "title": "Maps",
+        "shortDescription": "Web operating system with translucent window management, a virtual file system, and real-time synchronization.",
+        "longDescription": "Web operating system with translucent window management, a virtual file system, and real-time synchronization."
+      },
+      "pt": {
+        "title": "Maps",
+        "shortDescription": "Sistema operacional web com gerenciamento de janelas translúcidas, sistema de arquivos virtual e sincronização em tempo real.",
+        "longDescription": "Sistema operacional web com gerenciamento de janelas translúcidas, sistema de arquivos virtual e sincronização em tempo real."
+      },
+      "fr": {
+        "title": "Maps",
+        "shortDescription": "Système d'exploitation web avec gestion de fenêtres translucides, système de fichiers virtuel et synchronisation en temps réel.",
+        "longDescription": "Système d'exploitation web avec gestion de fenêtres translucides, système de fichiers virtuel et synchronisation en temps réel."
+      },
+      "de": {
+        "title": "Maps",
+        "shortDescription": "Web-Betriebssystem mit transluzenter Fensterverwaltung, virtuellem Dateisystem und Echtzeitsynchronisierung.",
+        "longDescription": "Web-Betriebssystem mit transluzenter Fensterverwaltung, virtuellem Dateisystem und Echtzeitsynchronisierung."
+      }
+    }
+  },
+  {
+    "id": "pet",
+    "featured": true,
+    "private": false,
+    "year": 2025,
+    "categoryIds": ["web-os"],
+    "technologyIds": ["react", "typescript", "vite", "websockets"],
+    "imageUrl": "/images/projects/aether-analytics.jpg",
+    "translations": {
+      "es": {
+        "title": "Pet",
+        "shortDescription": "Sistema operativo web con gestión de ventanas translúcidas, sistema de archivos virtual y sincronización en tiempo real.",
+        "longDescription": "Sistema operativo web con gestión de ventanas translúcidas, sistema de archivos virtual y sincronización en tiempo real."
+      },
+      "en": {
+        "title": "Pet",
+        "shortDescription": "Web operating system with translucent window management, a virtual file system, and real-time synchronization.",
+        "longDescription": "Web operating system with translucent window management, a virtual file system, and real-time synchronization."
+      },
+      "pt": {
+        "title": "Pet",
+        "shortDescription": "Sistema operacional web com gerenciamento de janelas translúcidas, sistema de arquivos virtual e sincronização em tempo real.",
+        "longDescription": "Sistema operacional web com gerenciamento de janelas translúcidas, sistema de arquivos virtual e sincronização em tempo real."
+      },
+      "fr": {
+        "title": "Pet",
+        "shortDescription": "Système d'exploitation web avec gestion de fenêtres translucides, système de fichiers virtuel et synchronisation en temps réel.",
+        "longDescription": "Système d'exploitation web avec gestion de fenêtres translucides, système de fichiers virtuel et synchronisation en temps réel."
+      },
+      "de": {
+        "title": "Pet",
+        "shortDescription": "Web-Betriebssystem mit transluzenter Fensterverwaltung, virtuellem Dateisystem und Echtzeitsynchronisierung.",
+        "longDescription": "Web-Betriebssystem mit transluzenter Fensterverwaltung, virtuellem Dateisystem und Echtzeitsynchronisierung."
+      }
+    }
+  }
+]
